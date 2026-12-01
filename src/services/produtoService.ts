@@ -22,7 +22,7 @@ const produtoService = {
         const resposta = await api.post<Produto>('produtos', formulario)
         return resposta.data;
     },
-    async atualiza(id: number, dados: ProdutoRequest){
+    async atualizar(id: number, dados: ProdutoRequest){
         const resposta = await api.put<Produto>(`produtos/${id}`, dados);
         return resposta.data;
     },
